@@ -1,0 +1,11 @@
+{
+  "id": "flamecomics",
+  "name": "Flame Comics",
+  "base": "https://flamecomics.xyz/",
+  "cdn": "https://cdn.flamecomics.xyz/uploads/images/series",
+  "list": "browse",
+  "seriesUrl": "series/{series_id}",
+  "chapterUrl": "series/{series_id}/{token}",
+  "coverUrl": "{cdn}/{series_id}/{cover}?{last_edit}",
+  "imageUrl": "{cdn}/{series_id}/{token}/{name}?{release_date}"
+}
