@@ -1,0 +1,11 @@
+{
+  "id": "comicasura-repo",
+  "name": "Comic Asura (repo)",
+  "base": "https://comicasura.net/",
+  "search": "advanced-search?name={query}&page={page}",
+  "latest": "advanced-search?sort=latest&page={page}",
+  "card": "div.grid-cols-3 > a[href]",
+  "cardImage": ".thumb-cover img[alt]",
+  "chapterPath": "/chapter-",
+  "pageImage": "img[onerror]"
+}
