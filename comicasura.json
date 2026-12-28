@@ -7,5 +7,5 @@
   "card": "div.grid-cols-3 > a[href]",
   "cardImage": ".thumb-cover img[alt]",
   "chapterPath": "/chapter-",
-  "pageImage": "img[onerror]"
+  "pageImage": "img[onerror*='2xstorage.com']"
 }
